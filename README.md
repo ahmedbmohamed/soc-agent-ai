@@ -17,13 +17,13 @@ in seconds, and shows the evidence behind its answer.
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Attack] --> B[Wazuh SIEM]
-    B --> C[Sorting<br/>rules + machine learning]
+    B --> C[Sorting: rules + machine learning]
     C --> D[Ticket]
-    D --> E[AI investigation<br/>read-only tools]
-    E --> F{L2 / L3 analyst<br/>approves?}
-    F -- yes --> G[Block the IP or<br/>isolate the machine]
+    D --> E[AI investigation with read-only tools]
+    E --> F{L2 or L3 approves?}
+    F -- yes --> G[Block the IP or isolate the machine]
     F -- no --> H[Rejected and logged]
 ```
 
