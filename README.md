@@ -92,4 +92,11 @@ Python, Flask, Wazuh, OpenSearch, FortiGate, iptables, auditd, scikit-learn, Gro
 
 ## Code
 
-The code is private. **It is available on request for recruiters and managers.**
+The code is private and cannot be downloaded from this page.
+
+**Do you want to see it, or do you need help with it?** Contact me first:
+[send me a request here](https://github.com/ahmedbmohamed/soc-agent-ai/issues/new?title=Code%20request)
+with your name, your company and why you need it. Requests on that page are public, so please do not
+write private information there.
+
+© 2026 Ahmed Benmohamed. All rights reserved. Please do not copy or reuse this content without my permission.
