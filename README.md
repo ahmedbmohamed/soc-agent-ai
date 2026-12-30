@@ -54,8 +54,11 @@ An L2 or L3 analyst approves or rejects the proposal. The action is then checked
 In the lab, the attacker could no longer reach the server after each approved action, and an L3
 analyst could restore the isolated machine.
 
-One simple rule acts without approval: after 3 critical attacks from the same address, that
-address is blocked for 60 minutes.
+Two actions can run without approval. On a critical brute-force, web or malware alert, the agent
+stops any shell that runs as the web server user. It can also block an address for 60 minutes, but only if the address
+comes from the connection and not from log text, an analyst already approved a block in the same /24
+network, and there were fewer than 5 automatic blocks in the last hour. In every other case, an analyst
+decides.
 
 ## Live alerts
 
@@ -82,7 +85,7 @@ Python, Flask, Wazuh, OpenSearch, FortiGate, iptables, auditd, scikit-learn, Gro
 - Only the Wazuh connector was tested on a real system. The Microsoft Sentinel, Splunk, Elastic
   and QRadar connectors were tested with simulated replies.
 - The AI can make mistakes. That is why a human approves its proposals.
-- 56 automatic tests cover safety, the investigation and the connectors.
+- 62 automatic tests cover safety, the investigation and the connectors.
 
 ## Next steps
 
